@@ -12,3 +12,4 @@
 
 ## Tips
 - [SpringでField InjectionよりConstructor Injectionが推奨される理由](http://pppurple.hatenablog.com/entry/2016/12/29/233141)
+- [Spring Boot 1.5の主な変更点 - Qiita](http://qiita.com/kazuki43zoo/items/c26d99bb57888e42eaf1)
